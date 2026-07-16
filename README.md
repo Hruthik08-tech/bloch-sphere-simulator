@@ -8,8 +8,8 @@ This project provides a simple 3D simulation for visualizing a qubit state on a 
 
 
 ## Demo / Screenshots
+<img width="1203" height="737" alt="Screenshot from 2026-07-16 18-18-28" src="https://github.com/user-attachments/assets/59b874e6-4bcb-4804-8c87-cc4f13f2fc43" />
 
-No screenshots are included yet. A screenshot can be added later to show the interface.
 
 ## Key Features
 
